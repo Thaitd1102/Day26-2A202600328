@@ -33,103 +33,60 @@ Yêu cầu:
 
 | File ảnh | Sản phẩm | Trạng thái |
 |---|---|---|
-| `screenshots/chatgpt-input.png` | ChatGPT | Đã chụp |
-| `screenshots/chatgpt-prompt.png` | ChatGPT | Đã chụp |
-| `screenshots/chatgpt-output1.png` | ChatGPT | Đã chụp |
-| `screenshots/chatgpt-output2.png` | ChatGPT | Đã chụp |
-| `screenshots/chatgpt-output3.png` | ChatGPT | Đã chụp |
-| `screenshots/chatgpt-output4.png` | ChatGPT | Đã chụp |
-| `screenshots/gemini-input.png` | Gemini | Đã chụp |
-| `screenshots/gemini-prompt1.png` | Gemini | Đã chụp |
-| `screenshots/gemini-prompt2.png` | Gemini | Đã chụp |
-| `screenshots/gemini-output1.png` | Gemini | Đã chụp |
-| `screenshots/gemini-output2vs3.png` | Gemini | Đã chụp |
-| `screenshots/gemini-output4.png` | Gemini | Đã chụp |
-| `screenshots/gemini-output5.png` | Gemini | Đã chụp |
+| [chatgpt-input.png](#chatgpt-input) | ChatGPT | Đã chụp |
+| [chatgpt-prompt.png](#chatgpt-prompt) | ChatGPT | Đã chụp |
+| [chatgpt-output1.png](#chatgpt-output1) | ChatGPT | Đã chụp |
+| [chatgpt-output2.png](#chatgpt-output2) | ChatGPT | Đã chụp |
+| [chatgpt-output3.png](#chatgpt-output3) | ChatGPT | Đã chụp |
+| [chatgpt-output4.png](#chatgpt-output4) | ChatGPT | Đã chụp |
+| [gemini-input.png](#gemini-input) | Gemini | Đã chụp |
+| [gemini-prompt1.png](#gemini-prompt1) | Gemini | Đã chụp |
+| [gemini-prompt2.png](#gemini-prompt2) | Gemini | Đã chụp |
+| [gemini-output1.png](#gemini-output1) | Gemini | Đã chụp |
+| [gemini-output2vs3.png](#gemini-output2vs3) | Gemini | Đã chụp |
+| [gemini-output4.png](#gemini-output4) | Gemini | Đã chụp |
+| [gemini-output5.png](#gemini-output5) | Gemini | Đã chụp |
 
-## 4. Cấu trúc slide deck
+## 4. Phụ lục ảnh minh chứng
 
-### S1 — Product Moment
+### ChatGPT Search
+<a name="chatgpt-input"></a>
+![chatgpt-input](./screenshots/chatgpt-input.png)
 
-- Sản phẩm + nhiệm vụ + entry point:
-- Người dùng mục tiêu:
-- Khoảnh khắc giá trị chính:
+<a name="chatgpt-prompt"></a>
+![chatgpt-prompt](./screenshots/chatgpt-prompt.png)
 
-### S2 — Workflow Evidence
+<a name="chatgpt-output1"></a>
+![chatgpt-output1](./screenshots/chatgpt-output1.png)
 
-- Trước khi dùng AI:
-- Trong khi dùng AI:
-- Sau khi nhận output:
-- 3 friction areas:
-  1. 
-  2. 
-  3. 
+<a name="chatgpt-output2"></a>
+![chatgpt-output2](./screenshots/chatgpt-output2.png)
 
-### S3 — Output & Trust
+<a name="chatgpt-output3"></a>
+![chatgpt-output3](./screenshots/chatgpt-output3.png)
 
-- Chất lượng output:
-- 6 tín hiệu đáng tin:
-  1. 
-  2. 
-  3. 
-  4. 
-  5. 
-  6. 
+<a name="chatgpt-output4"></a>
+![chatgpt-output4](./screenshots/chatgpt-output4.png)
 
-### S4 — Business Signal
+### Gemini
+<a name="gemini-input"></a>
+![gemini-input](./screenshots/gemini-input.png)
 
-- Giá:
-- Giới hạn:
-- Cost-Capability-Speed:
-- Pricing có khớp value không:
+<a name="gemini-prompt1"></a>
+![gemini-prompt1](./screenshots/gemini-prompt1.png)
 
-### S5 — Product Judgment
+<a name="gemini-prompt2"></a>
+![gemini-prompt2](./screenshots/gemini-prompt2.png)
 
-#### S5.1 Verdict
+<a name="gemini-output1"></a>
+![gemini-output1](./screenshots/gemini-output1.png)
 
-- Sản phẩm A: Strong / Promising / Weak / At Risk
-- Sản phẩm B: Strong / Promising / Weak / At Risk
-- Lý do:
+<a name="gemini-output2vs3"></a>
+![gemini-output2vs3](./screenshots/gemini-output2vs3.png)
 
-#### S5.2 User base + tăng trưởng
+<a name="gemini-output4"></a>
+![gemini-output4](./screenshots/gemini-output4.png)
 
-- Sản phẩm A:
-- Sản phẩm B:
-- Nguồn:
+<a name="gemini-output5"></a>
+![gemini-output5](./screenshots/gemini-output5.png)
 
-#### S5.3 Doanh thu / pricing power
-
-- Sản phẩm A:
-- Sản phẩm B:
-- Nguồn:
-
-#### S5.4 Moat phân tích
-
-| Sản phẩm | Data | Network | Switching cost | Brand | Distribution |
-|---|---|---|---|---|---|
-| A |  |  |  |  |  |
-| B |  |  |  |  |  |
-
-#### S5.5 Data flywheel + feedback loop
-
-- Sản phẩm A:
-- Sản phẩm B:
-
-#### S5.6 Niche Down + AI Feature Map
-
-- Niche của sản phẩm A:
-- Niche của sản phẩm B:
-- User Value:
-- Alignment:
-- Business Value:
-
-#### S5.7 Spark -> Loop -> System
-
-- Sản phẩm A đang ở giai đoạn:
-- Sản phẩm B đang ở giai đoạn:
-- Dự báo 12 tháng:
-
-#### S5.8 Liên hệ Lab 1 case
-
-- Rủi ro disruption-style:
-- Bài học áp dụng từ Lab 1:
